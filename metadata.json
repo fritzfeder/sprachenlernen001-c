@@ -1,0 +1,6 @@
+{
+  "name": "LinguaPad Studio",
+  "description": "Offline-fähige iPad-Sprachlern-WebApp für 12 Sprachen mit Polnisch-Kasus-Trainer, Zahlen-/Uhrzeit-Trainer, Lückentexten und Anki-Sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
